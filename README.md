@@ -115,16 +115,7 @@ I'm a **Bachelor of Computing (Integrated Honours)** student at **Belgium Campus
 ## GitHub analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=G-Baloyi&show_icons=true&hide_border=true&bg_color=0B1F33&title_color=5EEAD4&text_color=CBD5E1&icon_color=2DD4BF&ring_color=2DD4BF&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G-Baloyi&layout=compact&hide_border=true&bg_color=0B1F33&title_color=5EEAD4&text_color=CBD5E1&langs_count=6" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=G-Baloyi&hide_border=true&background=0B1F33&ring=2DD4BF&fire=F59E0B&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=5EEAD4&sideLabels=94A3B8&dates=94A3B8" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=G-Baloyi&theme=react-dark&hide_border=true&bg_color=0B1F33&color=CBD5E1&line=2DD4BF&point=F1F5F9&area=true&area_color=0F766E" alt="Contribution activity" width="100%"/>
 </p>
 
 ---
