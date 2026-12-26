@@ -85,7 +85,7 @@ I'm a **Bachelor of Computing (Integrated Honours)** student at **Belgium Campus
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href "https://github.com/G-Baloyi/Hospital-Management-System"><b> Hospital Record Management System</b><br/>
+      <a href "https://github.com/G-Baloyi/Hospital-Management-System"><b> Hospital Record Management System</b><a/><br/>
       Layered C# application with AES encryption, role-based access control, audit logging, background threads and events.<br/><br/>
       <code>C#</code> <code>.NET</code> <code>OOP</code> <code>AES</code>
     </td>
